@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.grocery.list",
+      "sha256_cert_fingerprints": [
+        "AB:B7:5F:80:A6:09:B9:B0:62:E7:EB:8B:A2:98:D0:4F:91:86:DC:65:59:F5:B3:26:C6:A2:6C:FB:C1:25:54:6B"
+      ]
+    }
+  }
+]
