@@ -1,2 +1,6 @@
 title: ""
 theme: null
+
+# Publish .well-known/assetlinks.json (Android App Links)
+include:
+  - ".well-known"
